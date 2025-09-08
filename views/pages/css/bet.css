@@ -3,6 +3,8 @@
     width: 10em;
 }
 
+.selection {border: 2px solid cyan;}
+
 #bets {
     display: flex; /* Makes the container a flex container */
     justify-content: space-between; /* Distributes space between items (optional) */
@@ -18,9 +20,13 @@
 }
 
 .bet_div {
-    display: flex; /* Makes the container a flex container */
-    align-items: center; /* Aligns items vertically (optional) */
-    justify-content: center;
+    display: flex;
+    /* align-items: center; */
+    justify-content: flex-start;
+    height: 20em;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-content: center;
 }
 
 .bet_user {
@@ -44,4 +50,58 @@
     max-height:10px;
     max-width:10px;
     padding-bottom: 10px;
+}
+
+#top_body {
+    display: flex; /* Makes the container a flex container */
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    padding-right:30%;
+}
+
+.new_body > * {
+    font-size: 30px;
+}
+
+#top_body {
+    border:1px solid black;
+    height:50%;
+    padding-top:10px;
+}
+
+#bottom_body {
+    border: 1px solid black;
+    height:50%;
+}
+
+/* Player Boxes */
+
+.player_box {
+    border: 1px solid black;
+    width: auto;
+    height:auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.player_box > * {
+    display: flex; /* Makes the container a flex container */
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.player_name {
+    width:auto;
+    padding:30px;
+    user-select: none;
+}
+#name_list {
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
 }
