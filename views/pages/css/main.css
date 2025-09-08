@@ -1,0 +1,14 @@
+/* Nav Bar */
+
+#nav {
+    background-color: black;
+    padding:5px;
+}
+
+#nav > * {
+    color: yellow;
+    padding:5px;
+}
+
+
+body {background-color: darkgray;}

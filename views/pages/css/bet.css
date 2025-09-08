@@ -1,0 +1,47 @@
+.bet_sec > * {
+    border: 1px solid black;
+    width: 10em;
+}
+
+#bets {
+    display: flex; /* Makes the container a flex container */
+    justify-content: space-between; /* Distributes space between items (optional) */
+    align-items: center; /* Aligns items vertically (optional) */
+    max-width: 10em;
+    padding:10px
+}
+
+.bet_title {
+    display: flex; /* Makes the container a flex container */
+    align-items: center; /* Aligns items vertically (optional) */
+    justify-content: center;
+}
+
+.bet_div {
+    display: flex; /* Makes the container a flex container */
+    align-items: center; /* Aligns items vertically (optional) */
+    justify-content: center;
+}
+
+.bet_user {
+    display: flex; /* Makes the container a flex container */
+    justify-content: space-between; /* Distributes space between items (optional) */
+    align-items: center; /* Aligns items vertically (optional) */
+    max-width: 7em;
+    padding: 7px;
+    border:1px solid black
+}
+
+.better {
+    user-select: none;
+    padding: 10px;
+}
+
+.add_btn {
+    padding:10px;
+    background-color: white;
+    border-radius: 10%;
+    max-height:10px;
+    max-width:10px;
+    padding-bottom: 10px;
+}
